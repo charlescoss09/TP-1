@@ -3,82 +3,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD BEAUTY - Salon d'Esthétique</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <title>MB BEAUTY - Salon d'Esthétique</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <img src="../images/logo.svg" alt="MD BEAUTY Logo" class="logo">
-        <nav>
+    <header class="site-header">
+        <div class="brand"><span>MB</span> BEAUTY</div>
+        <nav class="main-nav">
             <ul>
+                <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#apropos">À propos</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="#social">Réseaux Sociaux</a></li>
             </ul>
         </nav>
+        <a href="#contact" class="button button-outline">Réserver</a>
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Bienvenue chez MD BEAUTY</h1>
-            <p>Votre salon d'esthétique premium à Nkombo</p>
-        </div>
-    </section>
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero-panel animate-slide-up">
+                <span class="eyebrow">Salon d'esthétique</span>
+                <h1>Beauté premium à Moungali</h1>
+                <p>Maquillage, pédicure, manicure et coiffure à 10 000 F CFA. Un service haut de gamme pour vous sublimer dans une ambiance élégante.</p>
+                <div class="hero-actions">
+                    <a href="#services" class="button button-primary">Nos services</a>
+                    <a href="#contact" class="button button-secondary">Contactez-nous</a>
+                </div>
+            </div>
+            <div class="hero-panel hero-aside animate-fade-in">
+                <div class="hero-card">
+                    <span class="hero-card-tag">Promo du jour</span>
+                    <h2>Tous les services</h2>
+                    <p>Maquillage, Manicure, Pédicure, Coiffure</p>
+                    <strong class="hero-price">10 000 F CFA</strong>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <strong>4</strong>
+                        <span>Services</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>20+</strong>
+                        <span>Styles maîtrisés</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>100%</strong>
+                        <span>Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="services">
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&h=400&fit=crop" alt="Coiffure">
-            <div class="service-content">
-                <h2>Coiffure</h2>
-                <p>Découvrez nos services de coiffure : poses perruque pro et standard, tresses. Des styles uniques pour sublimer votre beauté.</p>
+        <section id="services" class="section services">
+            <div class="section-header animate-slide-up">
+                <span>Services</span>
+                <h2>Soins à 10 000 F CFA</h2>
+                <p>Un tarif unique pour un service professionnel et soigné, réalisé par une équipe experte.</p>
             </div>
-        </div>
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&h=400&fit=crop" alt="Manicure et Pédicure">
-            <div class="service-content">
-                <h2>Manicure et Pédicure</h2>
-                <p>Prenez soin de vos mains et pieds avec nos soins de manicure et pédicure professionnels.</p>
+            <div class="cards-grid">
+                <article class="service-card animate-slide-up-delay">
+                    <div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&h=900&fit=crop');"></div>
+                    <div class="service-body">
+                        <h3>Maquillage</h3>
+                        <p>Un look sur mesure pour vos événements, mariages et soirées.</p>
+                        <span class="price">10 000 F CFA</span>
+                    </div>
+                </article>
+                <article class="service-card animate-slide-up-delay">
+                    <div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&h=900&fit=crop');"></div>
+                    <div class="service-body">
+                        <h3>Pédicure</h3>
+                        <p>Soin raffiné pour des pieds doux et impeccables.</p>
+                        <span class="price">10 000 F CFA</span>
+                    </div>
+                </article>
+                <article class="service-card animate-slide-up-delay">
+                    <div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=900&h=900&fit=crop');"></div>
+                    <div class="service-body">
+                        <h3>Manicure</h3>
+                        <p>Des ongles parfaits avec une finition élégante et durable.</p>
+                        <span class="price">10 000 F CFA</span>
+                    </div>
+                </article>
+                <article class="service-card animate-slide-up-delay">
+                    <div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=900&h=900&fit=crop');"></div>
+                    <div class="service-body">
+                        <h3>Coiffure</h3>
+                        <p>Coupe, tresses et pose de perruque pro ou standard dans un style unique.</p>
+                        <span class="price">10 000 F CFA</span>
+                    </div>
+                </article>
             </div>
-        </div>
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&h=400&fit=crop" alt="Maquillage">
-            <div class="service-content">
-                <h2>Maquillage</h2>
-                <p>Notre équipe de maquilleurs vous offre des looks parfaits pour toutes occasions.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <div class="announcement">
-        <h3>🔔 Annonces Spéciales</h3>
-        <p>Promotions en cours et formations libres sur nos activités ! Restez connectés pour ne rien manquer.</p>
-    </div>
+        <section id="apropos" class="section about">
+            <div class="about-grid animate-slide-up">
+                <div>
+                    <span>À propos</span>
+                    <h2>MB BEAUTY, l'élégance accessible</h2>
+                    <p>Depuis notre salon à Moungali, nous créons des prestations esthétiques soignées, rapides et personnalisées. Notre ambition est de rendre chaque visite unique, confortable et réussie.</p>
+                </div>
+                <div class="about-highlights">
+                    <div>
+                        <strong>Ambiance premium</strong>
+                        <p>Un salon soigné et moderne pour une expérience relaxante.</p>
+                    </div>
+                    <div>
+                        <strong>Équipe experte</strong>
+                        <p>Professionnels formés pour des résultats impeccables.</p>
+                    </div>
+                    <div>
+                        <strong>Prix unique</strong>
+                        <p>Une offre claire à 10 000 F CFA pour tous nos services.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="contact" class="contact">
-        <h2>Contactez-nous</h2>
-        <div class="contact-info">
-            <div class="contact-item">
-                <h3>Localisation</h3>
-                <p>Nkombo, vers le marché des sinistrés</p>
+        <section id="contact" class="section contact">
+            <div class="contact-grid">
+                <div class="contact-card animate-slide-up">
+                    <span>Contact</span>
+                    <h2>Parlons beauté</h2>
+                    <p>Appelez-nous sur WhatsApp ou envoyez-nous un message pour réserver votre séance.</p>
+                    <div class="info-block">
+                        <strong>Adresse</strong>
+                        <p>115 bis avenue Boueta Mbongo, Moungali</p>
+                    </div>
+                    <div class="info-block">
+                        <strong>Téléphone / WhatsApp</strong>
+                        <p>065154499</p>
+                    </div>
+                    <div class="info-block">
+                        <strong>Réseau</strong>
+                        <p>TikTok : MB BEAUTY</p>
+                    </div>
+                </div>
+                <form class="contact-form animate-slide-up-delay" action="#" method="post">
+                    <input type="text" name="name" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                    <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+                    <button type="submit" class="button button-primary">Envoyer le message</button>
+                </form>
             </div>
-            <div class="contact-item">
-                <h3>Téléphone / WhatsApp</h3>
-                <p>066762506</p>
-            </div>
-            <div class="contact-item">
-                <h3>Réseaux Sociaux</h3>
-                <p>Suivez-nous sur TikTok : MD BEAUTY</p>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <footer>
-        <p>&copy; 2023 MD BEAUTY. Tous droits réservés.</p>
-        <div class="social">
-            <a href="#">TikTok</a>
-        </div>
+    <footer class="site-footer">
+        <p>&copy; 2024 MB BEAUTY. Tous droits réservés.</p>
     </footer>
 
-    <script src="../js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
